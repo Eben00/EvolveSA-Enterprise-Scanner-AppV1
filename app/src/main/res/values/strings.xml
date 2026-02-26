@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EvolveSA Scanner</string>
+    <string name="scan_license">Scan Driver's License</string>
+    <string name="scan_disk">Scan Vehicle Disk</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="login">Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="no_scans">No scans yet</string>
+    <string name="recent_scans">Recent Scans</string>
+</resources>
